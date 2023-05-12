@@ -1,0 +1,1 @@
+The list of connections between the devices are shown below:
